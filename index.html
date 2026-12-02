@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AngloMania — Learn German Cases</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>AngloMania</h1>
+        <p>
+          Practice German articles and cases: <strong>Nominativ</strong>,
+          <strong>Akkusativ</strong>, <strong>Dativ</strong>,
+          <strong>Genitiv</strong>.
+        </p>
+      </header>
+
+      <section class="hud">
+        <div><strong>Score:</strong> <span id="score">0</span></div>
+        <div><strong>Round:</strong> <span id="round">1</span></div>
+      </section>
+
+      <section class="card" id="exercise-card">
+        <h2 id="exercise-type">Exercise</h2>
+        <p class="prompt" id="prompt"></p>
+        <p class="sentence de" id="de-sentence"></p>
+        <p class="sentence en" id="en-sentence"></p>
+        <div class="options" id="options"></div>
+        <p class="feedback" id="feedback"></p>
+      </section>
+
+      <section class="helper">
+        <h3>Quick guide</h3>
+        <ul>
+          <li><strong>Nominativ:</strong> subject (who does the action?)</li>
+          <li><strong>Akkusativ:</strong> direct object (what is affected?)</li>
+          <li><strong>Dativ:</strong> indirect object (to/for whom?)</li>
+          <li><strong>Genitiv:</strong> possession (whose?)</li>
+        </ul>
+      </section>
+
+      <div class="actions">
+        <button id="next-btn" type="button" disabled>Next exercise</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
